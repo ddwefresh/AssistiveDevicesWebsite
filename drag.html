@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<!-- Viewport -->
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>DRAG Assistive Writing and Drawing Device | Assistive Device Library</title>
+		<meta name="description" content="A 3D printed device that lets people with arthritis or other hand mobility issues write or draw without a tight grip.">
+
+		<!-- Font: Fira Sans -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400&amp;display=swap" rel="stylesheet">
+
+		<!-- Stylesheet -->
+		<link href="css/styles.css" rel="stylesheet">
+	</head>
+	<body>
+
+		<!-- Site header with the name and the navigation -->
+		<header class="site-header">
+			<div class="wrapper header-inner">
+				<a class="site-name" href="index.html">Assistive Device Library</a>
+
+				<nav>
+					<!-- Small screens: details/summary makes a menu that opens without JavaScript -->
+					<details class="menu-mobile">
+						<summary>Menu</summary>
+						<ul>
+							<li><a href="index.html">Devices</a></li>
+							<li><a href="drag-maker.html">For makers</a></li>
+						</ul>
+					</details>
+					<!-- I also remvoed the All devices button as per their feedback from the 1 on 1 review.The button did the same thing as the Devices link and seemed redundant -->
+					<!-- Big screens: the links are shown in a row instead -->
+					<ul class="menu-desktop">
+						<li><a class="current" href="index.html">Devices</a></li>
+						<li><a href="drag-maker.html">For makers</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main class="wrapper">
+
+			<!-- Main info about the device -->
+			<article class="device">
+
+				<!-- Top part: photo on the left, summary on the right (on desktop) -->
+				<div class="device-intro">
+					<img class="device-photo" src="images/drag_image.png" alt="An image showing a mouse-like device with a pencil attached">
+
+					<div class="device-summary">
+						<h1>DRAG Assistive Writing and Drawing Device</h1>
+
+						<section class="glance">
+							<h2>At a glance</h2>
+							<ul>
+								<li>This device helps those with arthritis or other hand mobility issues to write or draw with little force required.</li>
+								<li>The design is suitable for both left and right-handed users.</li>
+							</ul>
+						</section>
+
+						<!-- dl = description list, good for a label and a value -->
+						<dl class="cost">
+							<dt>Cost</dt>
+							<dd>$0 - $10</dd>
+						</dl>
+
+						<a class="button" href="#">Request this device</a>
+					</div>
+				</div>
+
+				<!-- Bottom part: two columns on desktop -->
+				<div class="device-details">
+					<section>
+						<h2>How to use</h2>
+						<p>Check out the documentation for how to use, and here's a
+						<a href="https://www.youtube.com/watch?v=jLhcIw5cxS8">short video from the designers at PrintLab</a>.</p>
+					</section>
+
+					<section>
+						<h2>What it is</h2>
+						<p>An assistive device that enables users to write or draw
+						without having to form a tight closed grip with their fingers.</p>
+					</section>
+				</div>
+
+			</article>
+
+			<!-- Box that sends makers to their own page. 
+			This button is different from the other one to provide a clear visual distinction from the one above it. -->
+			<aside class="maker-box">
+				<div>
+					<h2>Want to make this yourself?</h2>
+					<p>Skills, time, tools and build instructions</p>
+				</div>
+				<a class="button-outline" href="drag-maker.html">Information for makers &rarr;</a>
+			</aside>
+
+			<!-- Links to the other devices -->
+			<section class="related">
+				<h2>Other devices that may help</h2>
+				<ul>
+					<li>
+						<a class="related-card" href="phone-stand.html">
+							<!-- span holds the focus outline so it stays solid while the photo fades -->
+							<span class="related-img"><img src="images/phone_stand_image.png" alt="Image showing a phone held up by a stand above a page"></span>
+							<h3>Smartphone Magnification Stand</h3>
+							<p>$0 - $10</p>
+						</a>
+					</li>
+					<li>
+						<a class="related-card" href="keyguard.html">
+							<span class="related-img"><img src="images/keyguard_image.png" alt="An image showing a keyboard with a clear cover around keys"></span>
+							<h3>Keyguard for Tecknet Wireless keyboard</h3>
+							<p>$0 - $10</p>
+						</a>
+					</li>
+				</ul>
+			</section>
+
+		</main>
+
+	</body>
+</html>
